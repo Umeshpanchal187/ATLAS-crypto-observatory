@@ -1,0 +1,23 @@
+ATLAS Crypto Observatory — Python Dependencies
+
+Target Environment: Python 3.12+
+
+Asynchronous WebSocket Client (Modules 1 & 2)
+
+websockets>=12.0
+
+Asynchronous File I/O for Lossless Flight Recorder (Module 3)
+
+aiofiles>=23.2.1
+
+Data Structuring and Analysis (Module 4)
+
+pandas>=2.2.0
+
+High-Performance Columnar Storage Engine (Module 4 & 5)
+
+pyarrow>=15.0.0
+
+Environment Configuration Manager (Module 7)
+
+python-dotenv>=1.0.1
